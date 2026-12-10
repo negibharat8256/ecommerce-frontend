@@ -94,13 +94,14 @@ All UI screenshots are available in the "screenshots" folder, including:
 ![Home page](screenshots/home.png)
 
 ### Products page (Light & Dark mode)
-![Products page (Light & Dark mode)](screenshots/products-light.png)
+![Products page in light mode](screenshots/products-light.png)
+![Products page in dark mode](screenshots/products-dark.png)
 
 ### Product details page
 ![Product details page](screenshots/products-details.png)
 
 ### Cart page
-![Users](screenshots/cart.png)
+![Cart page](screenshots/cart.png)
 
 ### Wishlist page
 ![Wishlist page](screenshots/wishlist.png)
@@ -110,6 +111,9 @@ All UI screenshots are available in the "screenshots" folder, including:
 
 ### Mobile navigation view
 ![Mobile navigation view](screenshots/mobile-menu.png)
+
+### Mobile product browsing
+![Mobile product browsing](screenshots/mobile-product.png)
 
 
 PROJECT STRUCTURE
